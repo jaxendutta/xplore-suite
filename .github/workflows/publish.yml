@@ -49,6 +49,10 @@ jobs:
       # Uses Open VSX trusted publishing (OIDC): the id-token permission lets
       # ovsx authenticate as this workflow, provided a trusted publisher for
       # this repo + workflow file is registered under the jxn namespace at
-      # open-vsx.org → User Settings → Trusted Publishers.
+      # open-vsx.org → User Settings → Trusted Publishers. The registration
+      # code (from the pending registration) is required on a private repo's
+      # first publish to activate it; ovsx reads it from this env var.
       - name: Publish to Open VSX Registry
         run: npx ovsx publish --skip-duplicate
+        env:
+          OVSX_REGISTRATION_CODE: ${{ secrets.OVSX_REGISTRATION_CODE }}
