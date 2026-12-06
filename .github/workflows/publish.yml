@@ -43,6 +43,6 @@ jobs:
           VSC_PAT: ${{ secrets.VSC_PAT }}
 
       - name: Publish to Open VSX Registry
-        run: npx ovsx publish --skip-duplicate -p "$OVSX_ID_TOKEN"
+        run: npx ovsx publish --skip-duplicate -p "$OVSX_PAT"
         env:
-          OVSX_ID_TOKEN: ${{ secrets.OVSX_ID_TOKEN }}
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
