@@ -1,40 +1,102 @@
+<div align="center">
+
+<img src="images/icon.png" alt="Xplore Suite" width="120" />
+
 # Xplore Suite
 
-The lightest viewers for your data files, in one install. This is an
-[extension pack](https://code.visualstudio.com/api/working-with-extensions/packaging-extension#extension-packs)
-that bundles the Xplore family of extensions:
+[![VS Code Marketplace](https://vsmarketplacebadges.dev/version-short/jxn.xplore-suite.svg?style=for-the-badge&color=8b5cf6)](https://marketplace.visualstudio.com/items?itemName=jxn.xplore-suite)
+[![Open VSX](https://img.shields.io/open-vsx/v/jxn/xplore-suite?style=for-the-badge&color=f97316&label=Open%20VSX)](https://open-vsx.org/extension/jxn/xplore-suite)
+[![License: MIT](https://img.shields.io/badge/License-MIT-3b82f6?style=for-the-badge)](LICENSE)
 
-- [Parquet Xplore](https://marketplace.visualstudio.com/items?itemName=jxn.parquet-xplore) — the lightest Apache Parquet viewer for VS Code.
-- [SQLite Xplore](https://marketplace.visualstudio.com/items?itemName=jxn.sqlite-xplore) — the lightest SQLite database viewer for VS Code.
+Open multi-gigabyte **Parquet** datasets and **SQLite** databases in milliseconds. Zero bloat, zero setup, right inside your editor.
 
-Each extension is also available individually, and they are developed and
-released independently. The pack exists purely so that installing one thing
-gets you both viewers.
+</div>
 
-## Good to know
+## What's Included
 
-Uninstalling Xplore Suite does **not** uninstall the individual extensions.
-This is standard VS Code extension pack behavior. Remove Parquet Xplore and
-SQLite Xplore separately if you only want to drop part of the suite, or both
-if you want to remove everything.
+Xplore Suite bundles both Xplore data viewers into a single install so you're ready for any columnar dataset or local database file out of the box.
 
-## Development
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <br />
+        <img src="images/parquet-xplore.png" alt="Parquet Xplore" width="72" />
+        <h3><a href="https://marketplace.visualstudio.com/items?itemName=jxn.parquet-xplore">Parquet Xplore</a></h3>
+        <p><em>The lightest Parquet viewer for your IDE</em></p>
+      </div>
+      <ul>
+        <li><strong>Instant byte-range lazy loading:</strong> open 50 GB Parquet files in milliseconds without loading them into memory</li>
+        <li><strong>Full codec support:</strong> Snappy, ZSTD, GZIP, Brotli, and LZ4</li>
+        <li><strong>Column profiling & cross-filtering:</strong> inline histograms, null ratios, and click-to-filter stats</li>
+        <li><strong>Rich cell inspectors:</strong> Date/Timestamp world map & clocks, formatted JSON, 16-byte Hex, and Text reader</li>
+        <li><strong>8 export formats:</strong> CSV, TSV, JSON, NDJSON, Markdown, HTML, XML, and SQL</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <br />
+        <img src="images/sqlite-xplore.png" alt="SQLite Xplore" width="72" />
+        <h3><a href="https://marketplace.visualstudio.com/items?itemName=jxn.sqlite-xplore">SQLite Xplore</a></h3>
+        <p><em>The lightest SQLite database viewer for your IDE</em></p>
+      </div>
+      <ul>
+        <li><strong>Page-level lazy loading:</strong> barely 1.5 MB on disk, opening 20 GB databases instantaneously</li>
+        <li><strong>Interactive ER Diagram:</strong> pan, zoom, inspect keys, export SVG/PNG, and copy 1-click DDL</li>
+        <li><strong>Built-in SQL Console:</strong> run read-only queries with templates, history, and execution timing</li>
+        <li><strong>Rich cell inspectors:</strong> inline image blob previews, JSON, 16-byte Hex, and Text reader</li>
+        <li><strong>8 export formats:</strong> CSV, TSV, JSON, NDJSON, SQL, Markdown, HTML, and XML</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-This repository contains no executable code. The whole extension is the
-manifest in `package.json`; the `extensionPack` entries reference the
-published extensions by `publisher.name`, so the pack never needs rebuilding
-when the individual extensions update.
+## Why Xplore Suite?
 
-```bash
-npm run package    # build xplore-suite-<version>.vsix
-npm run release    # interactive version bump, commit, and tag
-```
+<table frame="void" rules="all">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Ultra-Light & Fast</strong><br />
+      Engineered for a minimal memory footprint; only the rows, pages, and row groups on screen are ever read.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Read-Only by Design</strong><br />
+      Safely inspect production datasets and databases with zero risk of accidental edits.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Works Everywhere</strong><br />
+      Runs seamlessly in desktop VS Code and on the web (<code>vscode.dev</code>, <code>github.dev</code>), automatically matching your Dark, Light, or System theme.
+    </td>
+    <td width="50%" valign="top">
+      <strong>One Install, Independent Updates</strong><br />
+      Installing Xplore Suite brings in both viewers at once, while each extension continues to receive fast, independent updates.
+    </td>
+  </tr>
+</table>
 
-## Publishing
+---
 
-Releases follow the same flow as the individual extensions: `npm run release`
-bumps the version, commits, and pushes a `v*` tag. A GitHub Actions workflow
-then publishes the pack to both the VS Code Marketplace and Open VSX.
+## Supported File Formats
 
-Both target extensions must already be published on a registry before the
-pack can be published there.
+| Extension | File Formats | Viewer |
+| :--- | :--- | :--- |
+| **Parquet Xplore** | `.parquet`, `.pq` | Columnar grid, profiler & metadata diagnostics |
+| **SQLite Xplore** | `.sqlite`, `.sqlite3`, `.db`, `.db3`, `.sdb`, `.s3db` | Virtualized table grid, ER diagram & SQL console |
+
+> **Tip:** If another extension is already set as the default for one of these file types, right-click the file and choose **Open With… → Parquet Xplore** (or **SQLite Xplore**) once, and VS Code will remember your preference.
+
+## Good to Know
+
+Each viewer is also available individually on the VS Code Marketplace and Open VSX. Following standard VS Code extension pack behavior, uninstalling **Xplore Suite** will not automatically remove **Parquet Xplore** or **SQLite Xplore**, so you can keep whichever you need or uninstall them individually at any time.
+
+## Feedback & Support
+
+Have a question, bug report, or feature request for **Xplore Suite**, **Parquet Xplore**, or **SQLite Xplore**? Please open an issue in the [Xplore Suite issue tracker](https://github.com/jaxendutta/xplore-suite/issues) and include which extension and version you're using.
+
+---
+
+<div align="center">
+  <sub>MIT License · Built by <a href="https://github.com/jaxendutta">jxn</a></sub>
+</div>

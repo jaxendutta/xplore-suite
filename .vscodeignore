@@ -3,3 +3,4 @@
 scripts/**
 *.vsix
 node_modules/**
+.env

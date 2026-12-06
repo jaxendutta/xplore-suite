@@ -1,7 +1,7 @@
 {
   "name": "xplore-suite",
   "displayName": "Xplore Suite",
-  "description": "The lightest viewers for your data files: Apache Parquet and SQLite, together in one pack.",
+  "description": "The lightest Parquet & SQLite viewers for your IDE, in one pack.",
   "version": "0.1.0",
   "publisher": "jxn",
   "license": "MIT",
