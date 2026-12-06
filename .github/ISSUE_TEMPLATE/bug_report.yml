@@ -9,6 +9,7 @@ body:
       label: Extension
       description: Which Xplore extension is affected?
       options:
+        - Select one...
         - Parquet Xplore
         - SQLite Xplore
         - Xplore Suite (Extension Pack)

@@ -8,6 +8,7 @@ body:
       label: Extension
       description: Which Xplore extension is this about?
       options:
+        - Select one...
         - Parquet Xplore
         - SQLite Xplore
         - Xplore Suite (Extension Pack)
