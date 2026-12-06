@@ -37,12 +37,12 @@ jobs:
           fi
 
       - name: Publish to VS Code Marketplace
-        if: env.VSCE_PAT != ''
-        run: npx @vscode/vsce publish -p "$VSCE_PAT"
+        if: env.VSC_PAT != ''
+        run: npx @vscode/vsce publish -p "$VSC_PAT"
         env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
+          VSC_PAT: ${{ secrets.VSC_PAT }}
 
       - name: Publish to Open VSX Registry
-        run: npx ovsx publish --skip-duplicate
+        run: npx ovsx publish --skip-duplicate -p "$OVSX_ID_TOKEN"
         env:
-          OVSX_REGISTRATION_CODE: ${{ secrets.OVSX_REGISTRATION_CODE }}
+          OVSX_ID_TOKEN: ${{ secrets.OVSX_ID_TOKEN }}
