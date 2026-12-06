@@ -1,0 +1,29 @@
+name: General / Question
+description: Ask a question, share feedback, or open any other issue
+title: "[General]: "
+body:
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Extension
+      description: Which Xplore extension is this about?
+      options:
+        - General (All Extensions)
+        - Parquet Xplore
+        - SQLite Xplore
+        - Xplore Suite (Extension Pack)
+    validations:
+      required: true
+  - type: input
+    id: extension_version
+    attributes:
+      label: Extension Version (if applicable)
+      description: Version shown in the Extensions panel (e.g., 0.1.2)
+      placeholder: "0.1.2"
+  - type: textarea
+    id: description
+    attributes:
+      label: Details
+      description: Share your question, feedback, or details.
+    validations:
+      required: true
