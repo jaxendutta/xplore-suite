@@ -1,0 +1,46 @@
+{
+  "name": "xplore-suite",
+  "displayName": "Xplore Suite",
+  "description": "The lightest viewers for your data files: Apache Parquet and SQLite, together in one pack.",
+  "version": "0.1.0",
+  "publisher": "jxn",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jaxendutta/xplore-suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jaxendutta/xplore-suite/issues"
+  },
+  "homepage": "https://github.com/jaxendutta/xplore-suite#readme",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Extension Packs",
+    "Visualization",
+    "Data Science"
+  ],
+  "keywords": [
+    "parquet",
+    "sqlite",
+    "viewer",
+    "data",
+    "database",
+    "columnar",
+    "dataframe"
+  ],
+  "galleryBanner": {
+    "color": "#1e2430",
+    "theme": "dark"
+  },
+  "extensionPack": [
+    "jxn.parquet-xplore",
+    "jxn.sqlite-xplore"
+  ],
+  "scripts": {
+    "package": "npx @vscode/vsce package",
+    "release": "node scripts/release.js"
+  }
+}
