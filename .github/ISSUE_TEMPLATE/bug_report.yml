@@ -9,13 +9,10 @@ body:
       label: Extension
       description: Which Xplore extension is affected?
       options:
-        - Select one...
         - Parquet Xplore
         - SQLite Xplore
         - Xplore Suite (Extension Pack)
-        - General (All Extensions)
-    validations:
-      required: true
+        - General
   - type: input
     id: extension_version
     attributes:

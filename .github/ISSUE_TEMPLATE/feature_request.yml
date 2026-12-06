@@ -9,13 +9,10 @@ body:
       label: Extension
       description: Which Xplore extension is this for?
       options:
-        - Select one...
         - Parquet Xplore
         - SQLite Xplore
         - Xplore Suite (Extension Pack)
-        - General (All Extensions)
-    validations:
-      required: true
+        - General
   - type: textarea
     id: description
     attributes:
