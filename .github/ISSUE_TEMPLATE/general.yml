@@ -8,10 +8,10 @@ body:
       label: Extension
       description: Which Xplore extension is this about?
       options:
-        - General (All Extensions)
         - Parquet Xplore
         - SQLite Xplore
         - Xplore Suite (Extension Pack)
+        - General (All Extensions)
     validations:
       required: true
   - type: input
