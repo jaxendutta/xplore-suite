@@ -9,6 +9,9 @@ on:
   push:
     tags:
       - 'v*'
+  # Manual runs skip the tag check and the Marketplace publish, making them a
+  # safe way to verify the Open VSX trusted-publisher setup.
+  workflow_dispatch:
 
 jobs:
   publish:
@@ -28,6 +31,7 @@ jobs:
       # An extension pack is a manifest-only VSIX: no build or typecheck step,
       # but the target extensions must already exist on each registry.
       - name: Verify tag matches package.json version
+        if: github.event_name == 'push'
         run: |
           TAG_VERSION="${GITHUB_REF_NAME#v}"
           PKG_VERSION=$(node -p "require('./package.json').version")
@@ -37,7 +41,7 @@ jobs:
           fi
 
       - name: Publish to VS Code Marketplace
-        if: env.VSC_PAT != ''
+        if: github.event_name == 'push' && env.VSC_PAT != ''
         run: npx @vscode/vsce publish -p "$VSC_PAT"
         env:
           VSC_PAT: ${{ secrets.VSC_PAT }}
