@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/icon.png" alt="Xplore Suite" width="120" />
+<img src="https://raw.githubusercontent.com/jaxendutta/xplore-suite/main/images/icon.png" alt="Xplore Suite" width="120" />
 
 # Xplore Suite
 
@@ -21,8 +21,8 @@ Xplore Suite bundles both Xplore data viewers into a single install so you're re
     <td width="50%" valign="top">
       <div align="center">
         <br />
-        <img src="images/parquet-xplore.png" alt="Parquet Xplore" width="72" />
-        <h3><a href="https://marketplace.visualstudio.com/items?itemName=jxn.parquet-xplore">Parquet Xplore</a></h3>
+        <img src="https://raw.githubusercontent.com/jaxendutta/xplore-suite/main/images/parquet-xplore.png" alt="Parquet Xplore" width="72" />
+        <h3>Parquet Xplore</h3>
         <p><em>The lightest Parquet viewer for your IDE</em></p>
       </div>
       <ul>
@@ -36,8 +36,8 @@ Xplore Suite bundles both Xplore data viewers into a single install so you're re
     <td width="50%" valign="top">
       <div align="center">
         <br />
-        <img src="images/sqlite-xplore.png" alt="SQLite Xplore" width="72" />
-        <h3><a href="https://marketplace.visualstudio.com/items?itemName=jxn.sqlite-xplore">SQLite Xplore</a></h3>
+        <img src="https://raw.githubusercontent.com/jaxendutta/xplore-suite/main/images/sqlite-xplore.png" alt="SQLite Xplore" width="72" />
+        <h3>SQLite Xplore</h3>
         <p><em>The lightest SQLite database viewer for your IDE</em></p>
       </div>
       <ul>
