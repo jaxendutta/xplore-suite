@@ -2,6 +2,11 @@
 
 All notable changes to the Xplore Suite extension pack will be documented in this file.
 
+## 0.1.2
+
+- Reduced VSIX size from ~220 KB to ~48 KB by resizing the pack icon to 256×256 and excluding redundant files from the package.
+- Added GitHub issue templates with extension and version fields for consolidated feedback.
+
 ## 0.1.1
 
 - Updated Xplore Suite icon and normalized extension logos.

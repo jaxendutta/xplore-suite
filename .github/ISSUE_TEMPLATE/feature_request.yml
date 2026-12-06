@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest a feature or improvement for any Xplore extension
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Extension
+      description: Which Xplore extension is this for?
+      options:
+        - Parquet Xplore
+        - SQLite Xplore
+        - Xplore Suite (Extension Pack)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+      description: Describe what you'd like to see and how it would help your workflow.
+    validations:
+      required: true

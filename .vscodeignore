@@ -4,3 +4,7 @@ scripts/**
 *.vsix
 node_modules/**
 .env
+.gitignore
+release.bat
+images/parquet-xplore.png
+images/sqlite-xplore.png

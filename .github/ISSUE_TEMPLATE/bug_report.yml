@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a bug in Xplore Suite, Parquet Xplore, or SQLite Xplore
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Extension
+      description: Which Xplore extension is affected?
+      options:
+        - Parquet Xplore
+        - SQLite Xplore
+        - Xplore Suite (Extension Pack)
+    validations:
+      required: true
+  - type: input
+    id: extension_version
+    attributes:
+      label: Extension Version
+      description: Version shown in the Extensions panel (e.g., 0.1.2)
+      placeholder: "0.1.2"
+    validations:
+      required: true
+  - type: input
+    id: ide
+    attributes:
+      label: IDE & Version
+      description: Which IDE and version are you using? (e.g., VS Code 1.95, Cursor, Antigravity)
+      placeholder: "VS Code 1.95"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and steps to reproduce it.
+    validations:
+      required: true
