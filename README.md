@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jaxendutta/xplore-suite/main/images/icon.png" alt="Xplore Suite" width="120" />
+<img src="https://raw.githubusercontent.com/jaxendutta/xplore-suite/main/images/xplore-suite-logo.webp" alt="Xplore Suite" width="180" />
 
 # Xplore Suite
 

@@ -12,3 +12,4 @@ images/sqlite/**
 images/parquet/**
 images/*.gif
 images/*.mp4
+images/*.webp
