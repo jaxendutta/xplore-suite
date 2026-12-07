@@ -10,3 +10,5 @@ images/parquet-xplore.png
 images/sqlite-xplore.png
 images/sqlite/**
 images/parquet/**
+images/*.gif
+images/*.mp4
